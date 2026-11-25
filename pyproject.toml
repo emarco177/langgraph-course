@@ -1,0 +1,16 @@
+[project]
+name = "human-in-the-loop-memory"
+version = "0.1.0"
+description = "Human in the loop and persistence with LangGraph"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
+]

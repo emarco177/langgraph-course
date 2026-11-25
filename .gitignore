@@ -116,3 +116,6 @@ venv.bak/
 
 # Windows
 Thumbs.db
+
+# SqliteSaver database
+checkpoints.sqlite

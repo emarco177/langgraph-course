@@ -1,0 +1,19 @@
+[project]
+name = "langgraph-course-why-langgraph"
+version = "0.1.0"
+description = "Why LangGraph: create_agent runs on LangGraph, durable execution with a checkpointer"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-sqlite>=3.1.3",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
+]

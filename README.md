@@ -1,110 +1,148 @@
-# LangGraph🦜🕸️ – Develop LLM-Powered AI Agents
+# LangGraph 🦜🕸️ – Develop LLM-Powered AI Agents
 
+**Learn LangGraph by building real-world AI agents — ReAct, Reflection, Reflexion and Agentic RAG (Python).**
 
-![Logo](https://github.com/emarco177/langgraph-course/blob/main/banner.png)
+This repository is the hands-on companion to my Udemy bestseller. **Every branch is a project, every commit is a lesson.** Clone it, code along, and ship your own LangGraph agents — no toy examples, just real graphs using real APIs.
 
-[![Udemy](https://img.shields.io/badge/Udemy-Course-EC5252?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/course/langgraph/?couponCode=DEC-2026) 
-[![Rating](https://img.shields.io/badge/Rating-4.7/5-brightgreen?style=for-the-badge)](https://www.udemy.com/course/langgraph/) 
+![LangGraph Logo](/static/LangGraph_OSS%20Lockup_light.png)
+![LangChain Logo](/static/LangChain_OSS%20Lockup_light.png)
+
+[![Udemy](https://img.shields.io/badge/Udemy-Course-EC5252?style=for-the-badge&logo=udemy&logoColor=white)](https://www.udemy.com/course/langgraph/?couponCode=DEC-2026)
+[![Rating](https://img.shields.io/badge/Rating-4.7/5-brightgreen?style=for-the-badge)](https://www.udemy.com/course/langgraph/)
 [![Students](https://img.shields.io/badge/Students-13K+-blue?style=for-the-badge)](https://www.udemy.com/course/langgraph/?couponCode=DEC-2026)
-[![Twitter](https://img.shields.io/twitter/follow/EdenEmarco177?label=Follow&style=social)](https://twitter.com/EdenEmarco177)
 
-> **Build production-grade AI agents—fast.** This repository is the hands-on companion to my Udemy bestseller. Every branch is a *project*, every commit is a *lesson*. Clone it, code along, and ship your own LangGraph agents.
+[![Twitter Follow](https://img.shields.io/twitter/follow/EdenEmarco177?style=social)](https://twitter.com/EdenEmarco177)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
----
+![LangGraph Course](banner.png)
 
-## 🚀  What You'll Build
+## 💡 What You'll Build
 
-- **Agentic RAG** – Retrieval-Augmented Generation with self-correction & adaptive routing  
-- **ReAct Agent** – Reasoning + Acting loop implemented in LangGraph  
-- **Reflection & Reflexion Agents** – Agents that critique and improve themselves  
-- **Multi-Step Graphs** – Complex flows with conditionals, parallelism, and web-search tools
+| Project | Branch | Description |
+|---------|--------|-------------|
+| 🔎 [Search Agent](https://github.com/emarco177/langgraph-course/tree/project/search-agent) | `project/search-agent` | Warm-up: a web-search agent with LangChain's `create_agent` and Tavily |
+| 🧠 [ReAct Agent](https://github.com/emarco177/langgraph-course/tree/project/ReAct-agent) | `project/ReAct-agent` | The classic Reason + Act loop, built node by node in LangGraph |
+| 🛠️ [ReAct Agent – Function Calling](https://github.com/emarco177/langgraph-course/tree/project/ReAct-Agent-Function-Calling) | `project/ReAct-Agent-Function-Calling` | The same loop with native tool calling and `MessagesState` |
+| 🪞 [Reflection Agent](https://github.com/emarco177/langgraph-course/tree/project/reflection-agent) | `project/reflection-agent` | An agent that critiques and rewrites its own output |
+| 🔄 [Reflexion Agent](https://github.com/emarco177/langgraph-course/tree/project/reflexion-agent) | `project/reflexion-agent` | Self-correcting research agent: draft → search → revise with citations |
+| 🤖 [Agentic RAG](https://github.com/emarco177/langgraph-course/tree/project/agentic-rag) | `project/agentic-rag` | Corrective, Self- and Adaptive RAG: routing, document grading, hallucination checks |
 
----
+> ✨ **Tip:** check out a branch, then run `git log --oneline` to watch the lessons unfold commit by commit. Each branch has its own README with a lesson table.
 
-## 🗂️  Repository Map
+## 📚 Course Highlights
 
-| Branch | Project Snapshot | Live Code |
-|--------|------------------|-----------|
-| **project/agentic-rag** | Advanced RAG pipeline with grading, web-search & adaptive routing | [link](https://github.com/emarco177/langgaph-course/tree/project/agentic-rag) |
-| **project/ReAct-agent** | Classic ReAct (Reason + Act) agent in LangGraph | [link](https://github.com/emarco177/langgaph-course/tree/project/ReAct-agent) |
-| **project/reflection** | Minimal reflection demo – the *why* before the *wow* | [link](https://github.com/emarco177/langgaph-course/tree/project/reflection) |
-| **project/reflection-agent** | Full reflection agent that revises its own output | [link](https://github.com/emarco177/langgaph-course/tree/project/reflection-agent) |
-| **project/reflexion-agent** | Reflexion agent that learns from past runs | [link](https://github.com/emarco177/langgaph-course/tree/project/reflexion-agent) |
+- 🧩 **6 complete projects** — from a first agent to a self-correcting RAG system
+- 🕸️ **Graph-first thinking** — state, nodes, conditional edges, loops and routing
+- 🌍 **Real-world tools** — OpenAI, Tavily web search, Chroma, LangSmith tracing
+- 🏭 **Production-oriented** — modular code, typed state, tests where it matters
+- 🪜 **Commit-by-commit** — rewind to any lesson with `git checkout <hash>`
 
-> ✨ **Tip:** Checkout a branch, then use `git log --oneline` to watch the lessons unfold commit-by-commit.
+## 🤔 Learning Path
 
----
+### Phase 1: Agent Foundations
+1. 🔎 **Search Agent** — what an agent is, tools and the LLM loop
+2. 🧠 **ReAct Agent** — rebuild the loop yourself as a LangGraph graph
+3. 🛠️ **ReAct with Function Calling** — the modern, tool-calling version
 
-## 📚  Lesson-By-Lesson: *Agentic RAG* Branch
+### Phase 2: Agents That Improve Themselves
+4. 🪞 **Reflection Agent** — generate → critique → revise
+5. 🔄 **Reflexion Agent** — grounded self-critique with web search and citations
 
-| # | Commit | Lesson Title | Key Skill |
-|---|--------|--------------|-----------|
-| 1 | `5b2b18e` | Project Kick-Off | Repo & env setup |
-| 2 | `2693185` | Folder Structure 101 | Clean project scaffolding |
-| 3 | `513e3cf` | Ingestion Pipeline | Load & embed data |
-| 4 | `03f79ae` | Graph State | Passing memory between nodes |
-| 5 | `c2d71c7` | Retrieve Node | Context fetching with LangGraph |
-| 6 | `9107e7a` | Grade Docs Node | Structured relevance filtering |
-| 7 | `6d4fdc4` | Web Search Node | Tavily API integration |
-| 8 | `bc57b63` | Generation Node | Prompting & LLM calls |
-| 9 | `a450f9b` | Wiring the Graph | Fan-in, fan-out, conditionals |
-| 10 | `5400fb7` | Self-RAG | Let the LLM critique itself |
-| 11 | `034e53f` | Adaptive Router | Dynamic tool selection |
+### Phase 3: Advanced RAG
+6. 🤖 **Agentic RAG** — route, retrieve, grade, generate and self-check
 
-Feel free to cherry-pick commits or rewind with `git checkout <hash>` to experiment.
+## ▶️ Getting Started
 
----
+### 🛠️ Prerequisites
+- **This is not a beginner course** — basic software engineering concepts needed
+- Familiarity with git, Python, environment variables, classes, testing and debugging
+- 🐍 Python 3.10+
+- 📦 [uv](https://docs.astral.sh/uv/) or [Poetry](https://python-poetry.org/) (each branch uses one of them) — but NOT conda!
+- 🔑 An OpenAI API key; a [Tavily](https://tavily.com/) key for the search-based projects
+- No machine learning experience needed
 
-## ⚡  Quick Start
+### ⚙️ Setup
 
-```bash
-# 1. Clone & enter
-$ git clone https://github.com/emarco177/langgaph-course.git
-$ cd langgaph-course
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/emarco177/langgraph-course.git
+   cd langgraph-course
+   ```
 
-# 2. Choose a project branch
-$ git checkout project/agentic-rag  # for example
+2. **Pick a project branch**
+   ```bash
+   git checkout project/agentic-rag   # for example
+   ```
 
-# 3. Install deps (Poetry)
-$ poetry install
+3. **Install dependencies**
+   ```bash
+   uv sync          # branches with uv.lock
+   poetry install   # branches with poetry.lock
+   ```
 
-# 4. Run
-$ poetry run python main.py
-```
+4. **Create a `.env` file**
+   ```bash
+   OPENAI_API_KEY=...
+   TAVILY_API_KEY=...          # search-based projects
+   LANGSMITH_API_KEY=...       # optional – LangSmith tracing
+   LANGSMITH_TRACING=true      # optional
+   ```
 
-Create a `.env` file:
+5. **Run it**
+   ```bash
+   uv run python main.py       # or: poetry run python main.py
+   ```
 
-```bash
-OPENAI_API_KEY=...
-TAVILY_API_KEY=...          # optional – for web-search lessons
-LANGCHAIN_API_KEY=...       # optional – for LangSmith tracing
-LANGCHAIN_TRACING_V2=true   # optional
-PYTHONPATH=$(pwd)
-```
+6. **Follow the commits**
+   - Each commit is one lesson
+   - `git log --oneline` shows the progression
+   - `git checkout <hash>` jumps to any lesson
 
----
+## 🎯 Learning Objectives
 
-## 💼  Level-Up Your Career: LangJobs🦜
+By the end of this course, you'll be able to:
 
-Looking for your next role building Agents, RAG apps, or LangGraph integrations? Check the **[LangJobs.dev](https://langjobs.dev/)** board—built for the 150 000-strong AI-Engineering community.  
-Post a job or explore openings that use the exact tech stack you're mastering here.
+- Model an agent as a graph: state, nodes, edges and conditional routing
+- Build ReAct agents from scratch and with native tool calling
+- Make agents critique and improve their own output (Reflection & Reflexion)
+- Build self-correcting RAG with document grading and hallucination checks
+- Route between a vector store and live web search
+- Trace and debug agent runs with LangSmith
 
----
+## 💼 Level Up Your Career: LangJobs 🦜
 
-## 🤝  Join the Community
+Looking for your next role building agents, RAG apps or LangGraph integrations? Check the **[LangJobs.dev](https://langjobs.dev/)** board — built for the 150,000-strong AI-engineering community. Post a job or explore openings that use the exact stack you're learning here.
 
-- 💬  **Discord** – Private server for Q&A and project feedback  
-- 🐙  **GitHub Issues** – Bugs, ideas, PRs welcome!  
-- 🛠️  **Bonus Repos** – Extra templates & utilities for course alumni
+## 🤝 Join the Community
+
+- 💬 **Discord** — private server for Q&A and project feedback
+- 🐙 **GitHub Issues** — bugs, ideas and PRs welcome
+- 🛠️ **Bonus repos** — extra templates and utilities for course alumni
 
 > All future updates are free. Your one-time enrollment grows with the ecosystem.
 
-Enjoy the course & happy coding! 🎉
+## 🙏 Acknowledgements
+
+Big thanks to the **LangChain / LangGraph** team and their excellent [documentation and tutorials](https://docs.langchain.com/oss/python/langgraph/overview) that make this course possible.
+
+## 🌟 Support
+
+If you find this project helpful, please consider:
+- ⭐ Starring the repository
+- 🐛 Reporting issues
+- 💡 Contributing improvements
+- 📢 Sharing with others
 
 ---
 
-## 🙏  Acknowledgements
+<div align="center">
 
-Big thanks to the **LangChain / LangGraph** team and their excellent [documentation and tutorials](https://langchain-ai.github.io/langgraph/tutorials/introduction/) that make this course possible.
+### 🔗 Connect with Me
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://www.udemy.com/course/langgraph/?referralCode=FEA50E8CBA24ECD48212)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eden-marco/)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/EdenEmarco177)
+
+**Built with ❤️ by Eden Marco**
+
+</div>

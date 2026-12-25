@@ -50,4 +50,4 @@ if __name__ == "__main__":
             ]
         }
     )
-    print(res["messages"][LAST].content)
+    print(res["messages"][LAST].text)

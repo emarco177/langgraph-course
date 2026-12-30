@@ -17,9 +17,9 @@ graph LR;
         revise(revise)
         __end__([<p>__end__</p>]):::last
         __start__ --> draft;
-        draft --> execute_tools;
+        draft -.-> execute_tools;
+        draft -.-> __end__;
         execute_tools --> revise;
-        revise -.-> draft;
         revise -.-> execute_tools;
         revise -.-> __end__;
         classDef default fill:#f2f0ff,line-height:1.2
@@ -42,7 +42,7 @@ The agent uses a graph-based architecture with the following components:
 
 - **Entry Point**: `draft` node for initial response generation
 - **Processing Nodes**: `execute_tools` and `revise` for refinement
-- **Maximum Iterations**: 2 (configurable)
+- **Maximum Iterations**: 2 research rounds (configurable). Each batch of parallel tool calls and the revision that follows count as one round. A draft or revision without tool calls ends the graph immediately.
 - **Chain Components**: First responder and revisor using GPT-6.2 Sol
 - **Tool Integration**: Tavily Search for web research
 
@@ -97,10 +97,10 @@ uv run main.py
 
 ## Running Tests
 
-To run tests, use the following command:
+Run the graph tests offline with simulated model and search responses:
 
 ```bash
-uv run pytest . -s -v
+uv run python -m unittest -v
 ```
 
 ## Acknowledgements
